@@ -1,0 +1,7 @@
+print("Who are you")
+name=str(input("Enter your name:"))
+print("welcome"+  name+ "!")
+age=float(input("How old are you?"))
+print("your old"+ str(age)+ "years old")
+phone=float(input("Enter your phone number:"))
+print("thank you"+ name)
